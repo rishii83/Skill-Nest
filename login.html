@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register/Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo"></h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="login.html">Register/Login</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="container form-section">
+    <div class="form-image">
+      <img src="registernow.png" alt="Student registration">
+    </div>
+
+    <div class="form-wrapper">
+      <div class="form-box">
+        <h2>Register</h2>
+        <form id="registerForm">
+          <input type="text" id="name" placeholder="Enter Name" required>
+          <input type="email" id="email" placeholder="Enter Email" required>
+          <input type="password" id="password" placeholder="Enter Password" required>
+          <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+          <button type="submit" class="btn">Submit</button>
+          <button type="reset" class="btn">Cancel</button>
+          <p id="msg"></p>
+        </form>
+      </div>
+
+      <div class="form-box">
+        <h2>Login</h2>
+        <form id="loginForm">
+          <input type="email" id="loginEmail" placeholder="Enter Email" required>
+          <input type="password" id="loginPassword" placeholder="Enter Password" required>
+          <button type="submit" class="btn">Login</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
